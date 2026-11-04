@@ -1,14 +1,10 @@
 cff-version: 1.2.0
-message: "Para os arquivos exatos publicados, cite a URL e a versão GitHub r4. O DOI conceitual identifica a edição, não esses mesmos bytes."
+message: "Para os arquivos exatos publicados, cite a URL e a versão do GitHub."
 title: "The Open Logic Text — edição em português brasileiro"
 version: "2026-08-20-r4"
 date-released: "2026-08-20"
 authors:
   - name: "The Open Logic Project"
-identifiers:
-  - type: doi
-    value: "10.5281/zenodo.21973104"
-    description: "Linhagem conceitual; o registro Zenodo atual não é idêntico ao pacote GitHub r4."
 repository-code: "https://github.com/KokunoYumeto/OpenLogic-pt-BR"
 url: "https://github.com/KokunoYumeto/OpenLogic-pt-BR/releases/tag/v2026-08-20-r4"
 license: CC-BY-4.0
@@ -16,7 +12,7 @@ abstract: >-
   Adaptação independente em português brasileiro de The Open Logic Text. As fontes
   traduzidas e a cobertura do leitor são verificadas separadamente; consulte
   PUBLICATION_STATUS.json.
-  Tradução e composição assistidas por IA.
+  Tradução e composição feitas por IA.
 preferred-citation:
   type: book
   title: "The Open Logic Text — edição em português brasileiro"

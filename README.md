@@ -1,46 +1,38 @@
-<!-- reader722-public-20260925 -->
-# Texto de lógica aberta — leitor completo em português brasileiro
+# Texto de lógica aberta: tradução para o português brasileiro de *The Open Logic Text*
 
-Este leitor independente reúne os 722 arquivos-fonte traduzidos em 1124 páginas. O PDF verificado da revisão 2026-09-20-r2 é preservado exatamente. A completude estrutural não certifica a qualidade linguística; a revisão terminológica e do cânone continua em andamento.
-
-Tradução histórica assistida por IA: os registros consultados não permitem atribuir com segurança um modelo e nível de esforço a todos os trechos. Essa atribuição não é inventada. Empacotamento e verificação de identidade: OpenAI Codex — GPT-6 Astra, esforço Ultra. Não se afirma revisão humana.
+Tradução para o português brasileiro do manual *The Open Logic Text* (The Open Logic Project). O leitor completo reúne
+os 722 arquivos-fonte traduzidos em 1124 páginas, com LaTeX e fontes editáveis.
 
 - [PDF · 722/722](https://github.com/KokunoYumeto/OpenLogic-pt-BR/releases/download/v2026-09-25-reader722-r2/00_OpenLogic_pt-BR_722.pdf)
 - [LaTeX · 722/722](https://github.com/KokunoYumeto/OpenLogic-pt-BR/releases/download/v2026-09-25-reader722-r2/01_OpenLogic_pt-BR_722.tex)
-- [Fontes editáveis completas](https://github.com/KokunoYumeto/OpenLogic-pt-BR/releases/download/v2026-09-25-reader722-r2/02_OpenLogic_pt-BR_fontes.zip)
+- [Fontes editáveis completas](https://github.com/KokunoYumeto/OpenLogic-pt-BR/releases/download/v2026-09-25-reader722-r2/02_OpenLogic_pt-BR_fontes.zip) (a fonte exata do leitor publicado)
 - [Proveniência e limitações](https://github.com/KokunoYumeto/OpenLogic-pt-BR/releases/download/v2026-09-25-reader722-r2/03_OpenLogic_pt-BR_proveniencia.md)
 
-[Zenodo](https://doi.org/10.5281/zenodo.22951065) · [OpenLogic](https://kokunoyumeto.github.io/OpenLogic-translations/)
+## Como foi feito
 
-[Estado atual do leitor](PUBLICATION_STATUS.json) · [Auditoria histórica de 4 de setembro](history/PUBLICATION_STATUS_2026-09-04.json)
+A tradução foi feita por IA; os registros consultados não permitem atribuir com segurança um modelo e um nível de
+esforço a cada trecho, e essa atribuição não é inventada. O empacotamento e a verificação de identidade foram feitos
+pelo OpenAI Codex (GPT-6 Astra, esforço Ultra). A fonte é o commit `9620cc73f9c8e0ad003c514a5d3748f29611c4c0` do Open
+Logic; comandos e ambientes TeX, rótulos, referências e a estrutura da matemática são preservados, e a redação segue a
+terminologia de lógica e matemática usada no Brasil. Não há revisão humana.
 
-O ZIP é a fonte editável exata do leitor publicado; os arquivos históricos do repositório não substituem essa versão.
+## Estado
 
-<details><summary>Documentação histórica de 4 de setembro de 2026 (superada pelo leitor completo)</summary>
+Os 722 arquivos estão traduzidos e integrados no leitor. A completude estrutural não certifica a qualidade linguística:
+a revisão terminológica e do cânone continua em andamento. Veja o [estado do leitor](PUBLICATION_STATUS.json) e a
+[auditoria histórica de 4 de setembro](history/PUBLICATION_STATUS_2026-09-04.json); as versões anteriores continuam nas
+[publicações do GitHub](https://github.com/KokunoYumeto/OpenLogic-pt-BR/releases).
 
-Esta seção descreve o estado de 4 de setembro de 2026, não o leitor completo de 722/722 publicado posteriormente.
+## Fontes e créditos
 
-# The Open Logic Text — edição em português brasileiro
+- [The Open Logic Project](https://openlogicproject.org/), commit
+  [`9620cc73`](https://github.com/OpenLogicProject/OpenLogic/tree/9620cc73f9c8e0ad003c514a5d3748f29611c4c0).
+- A edição oficial em português [OpenLogicProject/OpenLogic-pt](https://github.com/OpenLogicProject/OpenLogic-pt)
+  (commit `51c227190f56bae45d19a85747fc031de430bd3c`) serviu como referência linguística e técnica onde havia
+  correspondência estrutural comprovada; detalhes em [TRANSLATION_NOTES.md](TRANSLATION_NOTES.md).
+- [Catálogo de traduções do OpenLogic](https://kokunoyumeto.github.io/OpenLogic-translations/).
+- Esta edição não é oficial e não implica endosso do Open Logic Project.
 
-Adaptação independente em português brasileiro do [Open Logic Project](https://openlogicproject.org/), sob CC BY 4.0. É uma edição assistida por IA e não oficial; não implica endosso do projeto original.
+## Licença
 
-Esta edição consta do [catálogo central de traduções](https://github.com/KokunoYumeto/OpenLogic-translations). A cobertura das fontes traduzidas e a cobertura de um leitor PDF são verificadas separadamente.
-
-## Ler e baixar
-
-- [Leitor publicado no GitHub — r4](https://github.com/KokunoYumeto/OpenLogic-pt-BR/releases/download/v2026-08-20-r4/00_OLP_pt-BR_CURRENT_LINKED_READER.pdf)
-- [Fontes editáveis, evidência e manifesto de r4](https://github.com/KokunoYumeto/OpenLogic-pt-BR/releases/tag/v2026-08-20-r4)
-- [Arquivo Zenodo da edição](https://doi.org/10.5281/zenodo.21973104)
-
-Os quatro arquivos do GitHub r4 foram baixados anonimamente em 4 de setembro de 2026 e correspondiam aos tamanhos e ao manifesto SHA-256 publicados. Aquele leitor tinha 1.030 páginas. Naquela data, o registro Zenodo continha outro PDF, com os bytes do leitor histórico r5, acompanhado de arquivos de fontes/evidência de outra geração. Não se afirmou identidade de pacote entre os dois espelhos.
-
-## Cobertura e trabalho restante
-
-A auditoria local daquela data verificou 722 arquivos traduzidos contra seu registro de hashes. Porém, o registro de compilação do leitor local r6 carregava 642 desses arquivos, não os 722. A integração e a verificação de um leitor independente com todo o corpus ainda estavam pendentes naquele momento; foram concluídas depois. Essa medição do leitor local r6 não é apresentada como uma nova auditoria da compilação pública r4.
-
-Os arquivos históricos `RELEASE_QA.json`, `ARTIFACT_SHA256.tsv` e `.zenodo.json` descrevem o candidato r5. Permanecem preservados como evidência, mas não provam a existência de uma publicação GitHub r5 nem a identidade dos arquivos locais posteriores. Os links de leitura e citação já não apontam para esse lançamento inexistente.
-
-Consulte [a auditoria histórica](history/PUBLICATION_STATUS_2026-09-04.json) para as identidades e diferenças verificadas naquele momento; o [estado atual](PUBLICATION_STATUS.json) documenta o leitor completo. As revisões exatas das fontes, a referência portuguesa oficial e a atribuição estão em [TRANSLATION_NOTES.md](TRANSLATION_NOTES.md) e [LICENSE.md](LICENSE.md).
-
-
-</details>
+CC BY 4.0, como o original; veja [LICENSE.md](LICENSE.md).
