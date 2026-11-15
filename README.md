@@ -27,9 +27,15 @@ a revisão terminológica e do cânone continua em andamento. Veja o [estado do 
 
 - [The Open Logic Project](https://openlogicproject.org/), commit
   [`9620cc73`](https://github.com/OpenLogicProject/OpenLogic/tree/9620cc73f9c8e0ad003c514a5d3748f29611c4c0).
-- A edição oficial em português [OpenLogicProject/OpenLogic-pt](https://github.com/OpenLogicProject/OpenLogic-pt)
-  (commit `51c227190f56bae45d19a85747fc031de430bd3c`) serviu como referência linguística e técnica onde havia
-  correspondência estrutural comprovada; detalhes em [TRANSLATION_NOTES.md](TRANSLATION_NOTES.md).
+- **Tradução de Pedro Lima.** A edição oficial em português do Open Logic Project,
+  [OpenLogicProject/OpenLogic-pt](https://github.com/OpenLogicProject/OpenLogic-pt) (commit
+  `51c227190f56bae45d19a85747fc031de430bd3c`, CC BY 4.0), é a tradução de Pedro Lima. Ela cobre 250 dos 722
+  arquivos, e nesses arquivos esta edição retoma o texto dele: em 165 deles mais de 90 % das sequências de oito
+  palavras são idênticas às dele, em 28 entre 50 % e 90 %; os outros 57 foram traduzidos de novo ou reescritos.
+  A lista arquivo por arquivo está em [PROVENIENCIA_OpenLogic-pt.tsv](PROVENIENCIA_OpenLogic-pt.tsv). Os 472
+  arquivos que a tradução dele não cobre foram traduzidos por IA (OpenAI Codex, esforço de raciocínio ultra).
+  Corrigido em 15 nov. 2026: antes, esta seção descrevia a tradução de Pedro Lima apenas como referência e não o
+  nomeava.
 - [Catálogo de traduções do OpenLogic](https://kokunoyumeto.github.io/OpenLogic-translations/).
 - Esta edição não é oficial e não implica endosso do Open Logic Project.
 

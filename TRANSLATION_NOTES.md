@@ -9,9 +9,9 @@ trabalho compreende 722 arquivos TeX.
 A edição preserva os comandos e ambientes TeX, os imports, os rótulos, as
 referências, os identificadores, a ordem dos ambientes e a estrutura da
 matemática. A redação em português segue a terminologia de lógica e
-matemática usada no Brasil. A edição `OpenLogicProject/OpenLogic-pt`, fixada
-no commit `51c227190f56bae45d19a85747fc031de430bd3c`, serviu como referência
-linguística e técnica onde havia correspondência estrutural comprovada.
+matemática usada no Brasil. Nos 250 arquivos que a tradução de Pedro Lima
+(`OpenLogicProject/OpenLogic-pt`, commit `51c227190f56bae45d19a85747fc031de430bd3c`) cobre, esta edição retoma o
+texto dele; a lista arquivo por arquivo está em `PROVENIENCIA_OpenLogic-pt.tsv`.
 
 O arquivo `translation_progress.tsv` liga cada unidade ao caminho e ao hash
 da fonte e do alvo. O pacote de evidência registra a autoridade, a cobertura,

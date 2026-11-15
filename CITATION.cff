@@ -5,6 +5,7 @@ version: "2026-08-20-r4"
 date-released: "2026-08-20"
 authors:
   - name: "The Open Logic Project"
+  - name: "Pedro Lima"
 repository-code: "https://github.com/KokunoYumeto/OpenLogic-pt-BR"
 url: "https://github.com/KokunoYumeto/OpenLogic-pt-BR/releases/tag/v2026-08-20-r4"
 license: CC-BY-4.0
@@ -12,12 +13,13 @@ abstract: >-
   Adaptação independente em português brasileiro de The Open Logic Text. As fontes
   traduzidas e a cobertura do leitor são verificadas separadamente; consulte
   PUBLICATION_STATUS.json.
-  Tradução e composição feitas por IA.
+  Os 250 arquivos cobertos pela tradução de Pedro Lima (OpenLogicProject/OpenLogic-pt) retomam o texto dele; os outros foram traduzidos por IA. Composição feita por IA.
 preferred-citation:
   type: book
   title: "The Open Logic Text — edição em português brasileiro"
   authors:
     - name: "The Open Logic Project"
+    - name: "Pedro Lima"
   version: "2026-08-20-r4"
   year: 2026
   url: "https://github.com/KokunoYumeto/OpenLogic-pt-BR/releases/tag/v2026-08-20-r4"
