@@ -1,7 +1,7 @@
 # Texto de lógica aberta: tradução para o português brasileiro de *The Open Logic Text*
 
-> **Edição oficial em português.** O Open Logic Project publica a tradução de Pedro Sá de Lima, completa e revista
-> por ele, em [OpenLogicProject/OpenLogic-pt](https://github.com/OpenLogicProject/OpenLogic-pt). A versão atual é a
+> **Edição oficial em português.** O Open Logic Project publica a tradução completa e revista de Pedro Sá de Lima
+> em [OpenLogicProject/OpenLogic-pt](https://github.com/OpenLogicProject/OpenLogic-pt). A versão atual é a
 > [26.12-pt](https://github.com/OpenLogicProject/OpenLogic-pt/releases/tag/26.12-pt) (5 de dezembro de 2026): o texto
 > completo (1.171 páginas) e os sete livros, em versão de tela e de impressão. Para ler o Open Logic Text em
 > português, use essa edição. Este repositório guarda a tradução anterior, feita por IA, descrita abaixo; parte do
