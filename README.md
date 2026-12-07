@@ -1,5 +1,12 @@
 # Texto de lógica aberta: tradução para o português brasileiro de *The Open Logic Text*
 
+> **Edição oficial em português.** O Open Logic Project publica a tradução de Pedro Sá de Lima, completa e revista
+> por ele, em [OpenLogicProject/OpenLogic-pt](https://github.com/OpenLogicProject/OpenLogic-pt). A versão atual é a
+> [26.12-pt](https://github.com/OpenLogicProject/OpenLogic-pt/releases/tag/26.12-pt) (5 de dezembro de 2026): o texto
+> completo (1.171 páginas) e os sete livros, em versão de tela e de impressão. Para ler o Open Logic Text em
+> português, use essa edição. Este repositório guarda a tradução anterior, feita por IA, descrita abaixo; parte do
+> texto da edição oficial partiu de rascunhos de IA oferecidos ao projeto (PRs #1–#20 daquele repositório).
+
 Tradução para o português brasileiro do manual *The Open Logic Text* (The Open Logic Project). O leitor completo reúne
 os 722 arquivos-fonte traduzidos em 1124 páginas, com LaTeX e fontes editáveis.
 
@@ -27,15 +34,17 @@ a revisão terminológica e do cânone continua em andamento. Veja o [estado do 
 
 - [The Open Logic Project](https://openlogicproject.org/), commit
   [`9620cc73`](https://github.com/OpenLogicProject/OpenLogic/tree/9620cc73f9c8e0ad003c514a5d3748f29611c4c0).
-- **Tradução de Pedro Lima.** A edição oficial em português do Open Logic Project,
-  [OpenLogicProject/OpenLogic-pt](https://github.com/OpenLogicProject/OpenLogic-pt) (commit
-  `51c227190f56bae45d19a85747fc031de430bd3c`, CC BY 4.0), é a tradução de Pedro Lima. Ela cobre 250 dos 722
-  arquivos, e nesses arquivos esta edição retoma o texto dele: em 165 deles mais de 90 % das sequências de oito
-  palavras são idênticas às dele, em 28 entre 50 % e 90 %; os outros 57 foram traduzidos de novo ou reescritos.
-  A lista arquivo por arquivo está em [PROVENIENCIA_OpenLogic-pt.tsv](PROVENIENCIA_OpenLogic-pt.tsv). Os 472
-  arquivos que a tradução dele não cobre foram traduzidos por IA (OpenAI Codex, esforço de raciocínio ultra).
-  Corrigido em 15 nov. 2026: antes, esta seção descrevia a tradução de Pedro Lima apenas como referência e não o
-  nomeava.
+- **Tradução de Pedro Sá de Lima.** A edição oficial em português do Open Logic Project,
+  [OpenLogicProject/OpenLogic-pt](https://github.com/OpenLogicProject/OpenLogic-pt) (CC BY 4.0), é a tradução de
+  Pedro Sá de Lima; desde 30 de novembro de 2026 ela cobre o texto inteiro e os sete livros (versão atual:
+  [26.12-pt](https://github.com/OpenLogicProject/OpenLogic-pt/releases/tag/26.12-pt)). Na versão comparada aqui (commit
+  `51c227190f56bae45d19a85747fc031de430bd3c`), ela cobria 250 dos 722 arquivos, e nesses arquivos esta edição retoma
+  o texto dele: em 165 deles mais de 90 % das sequências de oito palavras são idênticas às dele, em 28 entre 50 % e
+  90 %; os outros 57 foram traduzidos de novo ou reescritos. A lista arquivo por arquivo está em
+  [PROVENIENCIA_OpenLogic-pt.tsv](PROVENIENCIA_OpenLogic-pt.tsv). Os 472 arquivos que a tradução dele então não cobria
+  foram traduzidos por IA (OpenAI Codex, esforço de raciocínio ultra). Corrigido em 15 nov. 2026: antes, esta seção
+  descrevia a tradução de Pedro Lima apenas como referência e não o nomeava. Atualizado em 7 dez. 2026: a edição
+  oficial está completa, e o aviso no topo aponta para ela.
 - [Catálogo de traduções do OpenLogic](https://kokunoyumeto.github.io/OpenLogic-translations/).
 - Esta edição não é oficial e não implica endosso do Open Logic Project.
 
