@@ -18,8 +18,6 @@
   },
   "editable_latex": "https://github.com/KokunoYumeto/OpenLogic-pt-BR/releases/download/v2026-09-25-reader722-r2/01_OpenLogic_pt-BR_722.tex",
   "complete_source_zip": "https://github.com/KokunoYumeto/OpenLogic-pt-BR/releases/download/v2026-09-25-reader722-r2/02_OpenLogic_pt-BR_fontes.zip",
-  "zenodo_record": "https://zenodo.org/records/22951065",
-  "doi": "10.5281/zenodo.22951065",
   "public_release_evidence": "https://github.com/KokunoYumeto/OpenLogic-translations/blob/main/evidence/ROMANCE_READERS_PUBLIC_20260925.json",
   "historical_reconciliation": {
     "path": "history/PUBLICATION_STATUS_2026-09-04.json",
