@@ -25,7 +25,9 @@ permitem atribuir com segurança um modelo e um nível de esforço a cada trecho
 identidade foram feitos pelo OpenAI Codex (GPT-6 Astra, esforço Ultra). A fonte é o commit
 `9620cc73f9c8e0ad003c514a5d3748f29611c4c0` do Open Logic; comandos e ambientes TeX, rótulos, referências e a estrutura da
 matemática são preservados, e a redação segue a terminologia de lógica e matemática usada no Brasil. A parte traduzida
-por IA e as nossas alterações não tiveram revisão humana nesta versão.
+por IA e as nossas alterações não tiveram revisão humana nesta versão. As páginas de agosto de 2026 citavam a
+tradução dele como referência; em setembro essa indicação se perdeu, por engano nosso, quando a página foi refeita com
+o Codex, e voltou em novembro.
 
 ## Estado
 
