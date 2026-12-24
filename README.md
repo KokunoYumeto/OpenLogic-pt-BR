@@ -4,8 +4,10 @@
 > em [OpenLogicProject/OpenLogic-pt](https://github.com/OpenLogicProject/OpenLogic-pt). A versão atual é a
 > [26.12-pt](https://github.com/OpenLogicProject/OpenLogic-pt/releases/tag/26.12-pt) (5 de dezembro de 2026): o texto
 > completo (1.171 páginas) e os sete livros, em versão de tela e de impressão. Para ler o Open Logic Text em
-> português, use essa edição. Este repositório guarda a tradução anterior, feita por IA, descrita abaixo; parte do
-> texto da edição oficial partiu de rascunhos de IA oferecidos ao projeto (PRs #1–#20 daquele repositório).
+> português, use essa edição. Este repositório guarda uma versão anterior, que não é continuada. O ponto de partida
+> dela foi a tradução de Pedro Sá de Lima: 250 dos 722 arquivos são o texto dele, com algumas alterações nossas; os
+> outros 472 foram traduzidos por IA. As partes feitas por IA foram depois oferecidas ao projeto como rascunhos
+> (PRs #1–#20 daquele repositório), e ele as reviu e reelaborou para a edição oficial.
 
 Tradução para o português brasileiro do manual *The Open Logic Text* (The Open Logic Project). O leitor completo reúne
 os 722 arquivos-fonte traduzidos em 1124 páginas, com LaTeX e fontes editáveis.
@@ -17,11 +19,13 @@ os 722 arquivos-fonte traduzidos em 1124 páginas, com LaTeX e fontes editáveis
 
 ## Como foi feito
 
-A tradução foi feita por IA; os registros consultados não permitem atribuir com segurança um modelo e um nível de
-esforço a cada trecho, e essa atribuição não é inventada. O empacotamento e a verificação de identidade foram feitos
-pelo OpenAI Codex (GPT-6 Astra, esforço Ultra). A fonte é o commit `9620cc73f9c8e0ad003c514a5d3748f29611c4c0` do Open
-Logic; comandos e ambientes TeX, rótulos, referências e a estrutura da matemática são preservados, e a redação segue a
-terminologia de lógica e matemática usada no Brasil. Não há revisão humana.
+O ponto de partida foi a tradução de Pedro Sá de Lima, que então cobria 250 dos 722 arquivos: esses arquivos são o texto
+dele, com algumas alterações nossas. Os outros 472 foram traduzidos por IA (OpenAI Codex); os registros consultados não
+permitem atribuir com segurança um modelo e um nível de esforço a cada trecho. O empacotamento e a verificação de
+identidade foram feitos pelo OpenAI Codex (GPT-6 Astra, esforço Ultra). A fonte é o commit
+`9620cc73f9c8e0ad003c514a5d3748f29611c4c0` do Open Logic; comandos e ambientes TeX, rótulos, referências e a estrutura da
+matemática são preservados, e a redação segue a terminologia de lógica e matemática usada no Brasil. A parte traduzida
+por IA e as nossas alterações não tiveram revisão humana nesta versão.
 
 ## Estado
 
@@ -37,14 +41,14 @@ a revisão terminológica e do cânone continua em andamento. Veja o [estado do 
 - **Tradução de Pedro Sá de Lima.** A edição oficial em português do Open Logic Project,
   [OpenLogicProject/OpenLogic-pt](https://github.com/OpenLogicProject/OpenLogic-pt) (CC BY 4.0), é a tradução de
   Pedro Sá de Lima; desde 30 de novembro de 2026 ela cobre o texto inteiro e os sete livros (versão atual:
-  [26.12-pt](https://github.com/OpenLogicProject/OpenLogic-pt/releases/tag/26.12-pt)). Na versão comparada aqui (commit
-  `51c227190f56bae45d19a85747fc031de430bd3c`), ela cobria 250 dos 722 arquivos, e nesses arquivos esta edição retoma
-  o texto dele: em 165 deles mais de 90 % das sequências de oito palavras são idênticas às dele, em 28 entre 50 % e
-  90 %; os outros 57 foram traduzidos de novo ou reescritos. A lista arquivo por arquivo está em
-  [PROVENIENCIA_OpenLogic-pt.tsv](PROVENIENCIA_OpenLogic-pt.tsv). Os 472 arquivos que a tradução dele então não cobria
-  foram traduzidos por IA (OpenAI Codex, esforço de raciocínio ultra). Corrigido em 15 nov. 2026: antes, esta seção
-  descrevia a tradução de Pedro Lima apenas como referência e não o nomeava. Atualizado em 7 dez. 2026: a edição
-  oficial está completa, e o aviso no topo aponta para ela.
+  [26.12-pt](https://github.com/OpenLogicProject/OpenLogic-pt/releases/tag/26.12-pt)). A versão que serviu de base aqui (commit
+  `51c227190f56bae45d19a85747fc031de430bd3c`) cobria 250 dos 722 arquivos. Esses arquivos são o texto dele. Quanto foi
+  alterado em cada um está em [PROVENIENCIA_OpenLogic-pt.tsv](PROVENIENCIA_OpenLogic-pt.tsv): em 165 deles mais de 90 %
+  das sequências de oito palavras são as dele, em 28 entre 50 % e 90 %, em 57 menos. Os 472 arquivos que a tradução dele
+  então não cobria foram traduzidos por IA (OpenAI Codex, esforço de raciocínio ultra). Corrigido em 15 nov. 2026: antes,
+  esta seção descrevia a tradução dele apenas como referência e não o nomeava. Corrigido em 24 dez. 2026: o texto acima
+  ainda dizia que toda a tradução tinha sido feita por IA, e as descrições das publicações de agosto e setembro não
+  traziam o nome dele.
 - [Catálogo de traduções do OpenLogic](https://kokunoyumeto.github.io/OpenLogic-translations/).
 - Esta edição não é oficial e não implica endosso do Open Logic Project.
 
